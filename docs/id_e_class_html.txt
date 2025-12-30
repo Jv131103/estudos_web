@@ -1,0 +1,154 @@
+                    Atributos id e class
+                          no html
+
+
+Anatomia de uma tag:
+
+    HTML é uma linguagem de marcação.
+
+    Você marca o conteúdo para o navegador entender o que ele é.
+
+    Vamos usar este exemplo:
+
+        <p id="par1">par 1</a>
+
+    Agora vamos desmontar isso em partes
+
+        <p>
+
+        . < → início da tag
+
+        . p → nome da tag
+
+        . > → fim da abertura
+
+    Atributos (informações extras)
+
+        id="par1"
+
+    Estrutura de um atributo:
+
+        nome="valor"
+
+    Atributos sempre ficam na tag de abertura. 
+
+    O navegador entende: Essa tag terá uma função especial para algo, nesse caso,
+    identificador único
+
+    Conteúdo (texto ou outros elementos), apenas para casos de atributos COM CORPOS
+
+        par1
+
+        . É o que o usuário vê ou interage
+
+    Tag de fechamento:
+
+        </p>
+
+        . </ → indica fechamento
+
+        . a → mesmo nome da tag
+
+        . > → fim
+
+Tipos de atributos (MUITO IMPORTANTE):
+
+    Eles podem ser:
+
+    1. Atributos específicos da tag
+
+        EX:
+
+            src
+            alt
+
+    2. Atributos globais (funcionam em TODAS as tags)
+
+        EX:
+
+            id
+            class
+            title
+            style
+
+
+O que é id em HTML?
+
+    É um atributo identificador universal que pode ser atribuida ou chamada para qualquer tag, 
+    que possui a finalidade de demonstrar que aquela tag possui um endereço exclusivo 
+    somente dela.
+
+    Não podemos usar um id de nome específico em mais de uma tag, isso gerará conflito.
+
+O que é class em HTML?
+
+    É um atributo identificador universal que pode ser atribuido ou chamado para qualquer tag,
+    que possui a finalidade de demonstrar que aquela tag é uma referência não exclusiva
+    e que pode ser reutilizada em outras partes do html
+
+    Podemos usar class com vários nomes e forma separados por espaco e pode ser reutilizada
+    em mais de uma tag.
+
+
+                                A tag style
+
+Com ela é possivel gerar CSS em nossa página, ou seja, colocar a estética em nosso site.
+
+Ela fica excusivamente detro da tag head e sua função maior é definir a estética do site
+
+EX:
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>id e class em html</title>
+
+        <style>
+            h1 {
+                color: darkcyan,
+            }
+        </style>
+    </head>
+
+
+Repare que ele possui uma sintaxe diferente da dio HTML, embora o CSS também seja um editor
+de texto. Isso falaremos um pouco mnais adiante.
+
+EX:
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>id e class em html</title>
+
+        <style>
+            h1 {
+                color: darkcyan;
+                background-color: azure;
+            }
+
+            /*Especificando por id*/
+            #titulo-principal {
+                background-color: beige;
+            }
+
+            /*Especificando por class*/
+            .format-beauty {
+                text-align: center;
+            }
+
+            .block {
+                display: block;
+                text-align: left;
+            }
+        </style>
+    </head>
+    <body>
+        <h1 id="titulo-principal" class="format-beauty block">Usando id e class no html</h1>
+        <h1 class="format-beauty">Usando id e class no html</h1>
+    </body>
+    </html>
+
+Repare que cada um possui sua especificidade, por que possui os identificadores

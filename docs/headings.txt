@@ -1,0 +1,25 @@
+                Headings: do H1 ao H6
+
+Headings são o estilo de títulos da página.
+
+EX:
+
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Document</title>
+    </head>
+    <body>
+        <h1>Título principal</h1>
+        <h2>Título secundário</h2>
+        <h3>Título terciário</h3>
+        <h4>Título quartenário</h4>
+        <h5>Título quintenário</h5>
+        <h6 style="font-size: 20px;">Título sextuário</h6>
+    </body>
+    </html>
+
+O atributo style, permite definir estilo css em uma tag específica. Ele é útil quando precisamos
+fazer edições rápidas de estilo no site

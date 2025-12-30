@@ -1,0 +1,94 @@
+                            Estrutura do HTML
+
+Um arquivio html, é basicamente um interpretador de texto que o navegador utiliza
+para renderizar conteúdo e coisas na página. Ele é o interpretador, que permite
+ao navegador, observar e retornar o que precisa ser feito e interpretar de para que fique
+de forma visual e de fácil compreendimento. Ele o input de estrada, que permite o output
+de saída do naveador.
+
+Ele marca no navegado, como será a semântica da página
+
+Sua extensão é .html
+
+                                TAGs
+
+Uma tag, é basicamente uma estrutura que define o que será realizado e interpretado,
+seguindo a sua finalidade.
+
+Eles possuem a seguinte sintaxe:
+
+Case insensitive: Por ser um editor de texto, ela não diferencia minusculas de maiúscula,
+embora em certos casos, é necessário realizar de certas formas. para ficar mais estético,
+semântico e fácil de entender.
+
+ABRE E FECHA (COM CORPOS)
+
+    <tag atributos...>
+        conteudo
+    </tag> 
+
+ÚNICO (SEM CORPOS):
+
+    <tag atributos...>
+
+PS: Atributos são opcionais.
+
+Atributos precisam seguir o padrão:
+
+    <tag atributo1="algo", atributo2="outra coisa", atributon="MAIS COISAS">
+
+Perceba que cada tag possui uma hierarquia e prioridade, quanto mais externa ela for,
+mais importanmte será e será executado primeiro e depois os que está mais no interior.
+
+Enfim a estrutura do HTML SERÁ:
+
+<!DOCTYPE HTML>
+<html>
+    <head>
+        <title>Título da página</title>
+    </head>
+    <body></body>
+</html>
+
+Tal que:
+
+    <!DOCTYPE HTML>: Explicita que será interpretado como tipo HTML
+
+    <html></html>: Define ao navegador que será o escopo do html
+    
+    <head></head>: A cabeça do site, ou aba que define o que será renderizado
+
+    <title></title>: Define o título da página, ou seja, o nome da aba.
+    
+    <body></body>: O Corpo, ou seja, o conteúdo, semântica e estrutura que o navegador 
+    renderizará para leitura.
+
+EX: Criando arquivo index.html
+
+    <!DOCTYPE html>
+    <html>
+    <head lang="pt-BR">
+        <meta charset="UTF-8">
+        <title>Título da página</title>
+    </head>
+    <body>
+        <!--ISSO É UM COMENTÁRIO EM HTML-->
+        Texto puro, o HTML ENTENDE ISSO
+        <p>Isso é um parágrafo!</p>
+    </body>
+    </html>
+
+Outras tags:
+
+    <meta charset="UTF-8">: Define como será lido a página, ou seja, como será a codificação
+    de texto do site.
+
+    <p></p>: Define um parágrafo no site
+
+    <!-- -->: Permite gerar comentários em html. 
+    PS: São lidos e renderizados no navegador, embora, não realizem nenhuma função.
+
+Atributos:
+
+    <head lang="pt-BR">: Isso diz ao navegador, que o conteúdo será traduzido
+    para português do Brasil.

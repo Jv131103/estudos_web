@@ -1,0 +1,54 @@
+            Um pouco mais de estrutura e meta view-port
+
+No VS-CODE, possuímos alguns atalhos automáticos para gerar uma estrutura básica
+de html.
+
+Para isso em um arquivo html, digite:
+
+    ! (E CLICA NO ATALHO QUE O VS CODE VAI MOSTRAR)
+
+    ou
+
+    html:5 (E CLICA NO ATALHO QUE O VS CODE VAI MOSTRAR)
+
+E aqui, você vai ver o seguinte:
+
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title></title>
+    </head>
+    <body>
+
+    </body>
+    </html>
+
+E VOU ADICIONAR:
+
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Título da página</title>
+    </head>
+    <body>
+        <!--ISSO É UM COMENTÁRIO EM HTML-->
+        <h1>TÍTULO PRINCIPAL</h1>
+        <p>Um parágrafo!</p><br>    
+    </body>
+    </html>
+
+Tal que:
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">:
+    Ela serve para uso de dispositivos móveis. Ela renderiza de forma específica
+    para renderizar páginas em dispositivos móveis.
+
+    <h1></h1>: É o título da página. Ele é o título definido como PRINCIPAL
+
+    <br>: Representa uma quebra de linha. Algumas tags podem ser in-line, ou seja,
+    escrevem na mesma linha e outras podem ser line, ou seja, escreve em uma e depois
+    passa para outra linha e o br, possui a função de realizar quebra de linha.
