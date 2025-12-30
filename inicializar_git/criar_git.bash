@@ -39,7 +39,7 @@ print_msg verde "Arquivos adicionados e commit realizado com sucesso!"
 
 # Adicionar repositório remoto
 print_msg amarelo "Adicionando repositorio remoto..."
-git remote add origin https://github.com/$usuario/$repositorio.git || {
+git remote add origin git@github.com:/$usuario/$repositorio.git || {
     print_msg vermelho "Erro ao adicionar repositório remoto."; exit 1;
 }
 print_msg verde "Repositorio remoto configurado com sucesso!"
